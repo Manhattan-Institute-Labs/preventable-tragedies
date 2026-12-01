@@ -74,6 +74,7 @@ foster_nathaniel_WA,Nathaniel Foster,WA,INC-000004,1,0,2026-07,2026-07,,,,police
 francilus_kersten_FL,Kersten Francilus,FL,INC-000016,1,1,2025-04-01,2025-04-01,,,,prior_police_contact competency edp_call family_sought_help medication_lapse psych_medication mh_history,,
 freeman_hayden_AR,Hayden Freeman,AR,INC-000125,1,1,2026-10-16,2026-10-16,,,,prior_hospital_discharge police_brought_for_eval edp_call,,
 fry_michael_TX,Michael Fry,TX,INC-000211,1,1,2018-09-03,2018-09-03,28,,,police_brought_for_eval prior_arrests,,909
+funderburk_davius_NC,Davius Lamonte Funderburk,NC,INC-000234,1,0,2025-11-25,2025-11-25,,,,crisis_call,,
 gantt_precious_PA,Precious L. Gantt,PA,INC-000228,1,1,2026-11-16,2026-11-16,,,,prior_custody_release prior_arrests competency,,
 gayden_shavon_IL,Shavon Gayden,IL,INC-000106,1,1,2026-10-04,2026-10-04,4,,,prior_custody_release police_brought_for_eval prior_police_contact prior_arrests family_sought_help mh_history,,
 geisler_timothy_PA,Timothy David Geisler,PA,INC-000139,1,1,2026-10-01,2026-10-01,,,,prior_custody_release mh_history,,
@@ -81,6 +82,7 @@ gigler_thomas_CA,Thomas Gigler,CA,INC-000077,1,0,2026-09-23,2026-09-23,,,,mh_his
 gigliotti_francis_MA,Francis Gigliotti,MA,INC-000208,1,1,2025-07-11,2025-07-11,,,,prior_police_contact edp_call crisis_call mh_history,,
 gille_bradford_MI,Bradford James Gille,MI,INC-000028,1,1,2025-07-26,2025-07-26,,,,police_brought_for_eval prior_arrests competency mh_history,,
 giudice_milania_FL,Milania Giudice,FL,INC-000076,1,1,2026-09-24,2026-09-24,1,,,prior_hospital_discharge prior_arrests edp_call crisis_call,,
+glenn_franklin_TX,Franklin Ray Glenn,TX,INC-000233,1,1,2026-11-30,2026-11-30,,,,prior_custody_release police_brought_for_eval prior_arrests crisis_call psych_medication mh_history,,
 gomer_cherish_UT,Cherish Christine Gomer,UT,INC-000161,1,1,2025-08-04,2025-08-04,5,1,1,prior_arrests mh_history,,124
 gonzales_corree_MA,Corree K. Gonzales,MA,INC-000136,1,1,2025-10-20,2025-10-20,,,,prior_arrests competency mh_history,,
 gosnell_taylor_SC,Taylor Gosnell,SC,INC-000091,1,1,2026-09-29,2026-09-29,,,,prior_hospital_discharge police_brought_for_eval prior_arrests crisis_call,,
@@ -198,6 +200,7 @@ williams_anthony_,Anthony Williams,,INC-000232,1,0,2025-11-01,2025-11-01,,,,prio
 williams_vickie_FL,Vickie Williams,FL,INC-000072,1,1,2022-12-31,2022-12-31,,,,prior_arrests homeless diagnosis_named,schizophrenia,
 wiseman_andrew_SC,Andrew Wiseman,SC,INC-000069,1,1,2026-03,2026-03,,,,competency psych_medication,,
 wolf_kelley_UT,Kelley Wolf,UT,INC-000002,1,0,2025-06-13,2025-06-13,,,,police_brought_for_eval crisis_call,,
+wood_lindsay_MI,Lindsay Marie Wood,MI,INC-000235,1,1,2026-11-26,2026-11-26,,,,police_brought_for_eval competency crisis_call mh_history,,
 woodworth_william_MA,William Woodworth,MA,INC-000105,1,1,2026-08-21,2026-08-21,,,,prior_hospital_discharge prior_police_contact prior_arrests crisis_call mh_history,bipolar disorder,
 wright_alexander_NY,Alexander Wright,NY,INC-000148,1,1,2021-05-31,2021-05-31,,,,police_brought_for_eval,,837
 young_donovan_AL,Donovan Axton Young,AL,INC-000031,1,1,2026-09-06,2026-09-06,,,,competency crisis_call mh_history,,
