@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-01",
- "stories": 595,
- "stories_strict": 473,
+ "updated": "2026-12-02",
+ "stories": 599,
+ "stories_strict": 475,
  "by_category": {
   "violent": 162,
-  "smi": 152,
-  "unclassified": 145,
-  "petty": 136
+  "smi": 154,
+  "unclassified": 146,
+  "petty": 137
  },
- "offenders": 558,
+ "offenders": 562,
  "offenders_multiple_incidents": 10,
  "by_state": {
-  "NY": 133,
-  "FL": 67,
+  "NY": 134,
+  "FL": 68,
   "CA": 41,
   "TX": 28,
   "MI": 26,
   "IL": 24,
   "MA": 23,
   "OH": 20,
+  "NC": 19,
   "WA": 19,
-  "NC": 18,
   "UT": 14,
   "PA": 13,
   "GA": 13,
@@ -62,7 +62,7 @@
  },
  "by_state_strict": {
   "NY": 117,
-  "FL": 52,
+  "FL": 53,
   "CA": 31,
   "TX": 24,
   "MI": 20,
@@ -110,24 +110,24 @@
   "NM": 1
  },
  "by_release_status": {
-  "none stated": 337,
+  "none stated": 338,
   "parole": 71,
-  "bail/bond": 65,
+  "bail/bond": 67,
   "probation": 43,
   "early release": 33,
   "supervised release": 30,
-  "pretrial release": 14,
+  "pretrial release": 15,
   "charges dropped": 2
  },
  "by_offense_type": {
-  "homicide": 133,
+  "homicide": 135,
   "assault": 105,
   "drug offense": 50,
   "shooting": 43,
   "sexual assault": 42,
   "other": 41,
   "burglary": 27,
-  "theft/larceny": 26,
+  "theft/larceny": 27,
   "weapons offense": 22,
   "robbery": 20,
   "DUI/vehicular": 19,
@@ -140,8 +140,8 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 388,
-  "property": 74,
+  "violent": 390,
+  "property": 75,
   "drug": 50,
   "other": 45,
   "weapons": 22
@@ -233,6 +233,7 @@
   "2026-08": 31,
   "2026-09": 35,
   "2026-10": 34,
-  "2026-11": 19
+  "2026-11": 22,
+  "2026-12": 1
  }
 }
