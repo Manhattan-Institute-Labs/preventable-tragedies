@@ -118,6 +118,7 @@ king_demonte_MN,Demonte Tyvell King,MN,INC-000068,1,1,2024-12-18,2024-12-18,,,,p
 knipe_john_NJ,John P. Knipe Jr.,NJ,INC-000230,1,1,2026-11-12,2026-11-12,,,,prior_hospital_discharge prior_police_contact prior_arrests edp_call crisis_call medication_lapse psych_medication treatment_refusal mh_history,,
 labidi_aymen_TX,Aymen Labidi,TX,INC-000155,1,1,2025-04-08,2025-04-08,,,,prior_custody_release prior_arrests competency,,1000587
 lamb_daniel_AZ,Daniel Lamb,AZ,INC-000067,1,1,2026-09-22,2026-09-22,,,,prior_arrests family_sought_help mh_history,,
+lasota_ziz_MD,Ziz LaSota,MD,INC-000244,1,0,2026-12-03,2026-12-03,,,,competency,,
 lavie_adva_CA,Adva Lavie,CA,INC-000180,1,0,2026-07-28,2026-07-28,,,,competency mh_history,post-traumatic stress disorder,1003454
 leahy_christopher_WA,Christopher Leahy,WA,INC-000088,1,0,2026-05-10,2026-05-10,,,,competency,,
 lewis_eric_PA,Eric Lewis,PA,INC-000120,1,1,2026-10-12,2026-10-12,2,3,1,police_brought_for_eval prior_arrests,,
@@ -147,6 +148,7 @@ ogbodiegwu_benedict_TX,Benedict Chinedu Ogbodiegwu Jr.,TX,INC-000057,1,1,2026-09
 page_edwin_NY,Edwin Page,NY,INC-000156,1,1,2025-04-25,2025-04-25,10,,,prior_arrests edp_call homeless mh_history,,1000681
 parks_christopher_AR,Christopher Wayne Parks,AR,INC-000078,1,1,2023-07-20,2023-07-20,,,,competency homeless mh_history,schizophrenia,
 patel_samit_MN,Samit Apurva Patel,MN,INC-000215,1,1,2026-11-16,2026-11-16,,,,edp_call crisis_call family_sought_help,,
+petty_charles_FL,Charles Daniel Petty III,FL,INC-000245,1,1,2026-12-01,2026-12-01,0,,,prior_arrests mh_history,,
 pfister_kristoffer_CA,Kristoffer Hans Pfister,CA,INC-000070,1,1,2026-09-16,2026-09-16,,5,,prior_hospital_discharge prior_custody_release prior_arrests crisis_call mh_history diagnosis_named,bipolar disorder,
 pinkney_vincent_NY,Vincent Pinkney,NY,INC-000080,1,1,2021-12-02,2021-12-02,,1,,prior_custody_release prior_arrests competency psych_medication diagnosis_named,schizophrenia,
 pizarro_justine_NY,Justine Randall-Pizarro,NY,INC-000159,1,1,2025-06,2025-06,12,,,prior_custody_release prior_arrests,,1001036
@@ -156,7 +158,8 @@ qi_tailei_NC,Tailei Qi,NC,INC-000061,1,1,2023-08,2023-08,,,,competency mh_histor
 ray_sahara_HI,Sahara Ray,HI,INC-000137,1,1,2026-10,2026-10,,,,prior_hospital_discharge mh_history,,
 rebold_brian_PA,Brian J. Rebold,PA,INC-000032,1,1,2024-08-04,2024-08-04,2,2,,prior_custody_release prior_arrests competency,schizophrenia,
 reed_lawrence_IL,Lawrence Reed,IL,INC-000168,1,1,2025-11-17,2025-11-17,72,15,8,prior_hospital_discharge prior_custody_release prior_police_contact prior_arrests competency psych_medication homeless mh_history,,71 1002095
-reiner_nick_CA,Nick Reiner,CA,INC-000242,1,1,2025-12-14,2025-12-14,,,,prior_hospital_discharge psych_medication homeless mh_history diagnosis_named,schizophrenia; schizoaffective disorder,
+reiner_nick_CA,Nick Reiner,CA,INC-000242,1,1,2025-12-14,2025-12-14,,,,prior_hospital_discharge medication_lapse psych_medication homeless mh_history diagnosis_named,schizophrenia; schizoaffective disorder,
+reisinger_terry_PA,Terry Reisinger,PA,INC-000246,1,0,2025-03-29,2025-03-29,,,,crisis_call,,
 richardson_anthony_NC,Anthony Richardson,NC,INC-000060,1,1,2026-09-18,2026-09-18,,,,crisis_call mh_history,post-traumatic stress disorder,
 rivera_ramon_NY,Ramon Rivera,NY,INC-000151,1,1,2024-11-18,2024-11-18,20,,,prior_custody_release police_brought_for_eval prior_police_contact prior_arrests crisis_call homeless mh_history,,782
 robinson_nicholas_NC,Nicholas Robinson,NC,INC-000239,1,1,2026-11-30,2026-11-30,,,,prior_arrests family_sought_help mh_history,,

@@ -1,18 +1,18 @@
 {
  "updated": "2026-12-04",
- "stories": 602,
+ "stories": 603,
  "stories_strict": 477,
  "by_category": {
   "violent": 163,
-  "smi": 155,
+  "smi": 156,
   "unclassified": 147,
   "petty": 137
  },
- "offenders": 565,
+ "offenders": 566,
  "offenders_multiple_incidents": 10,
  "by_state": {
   "NY": 134,
-  "FL": 69,
+  "FL": 70,
   "CA": 42,
   "TX": 28,
   "MI": 26,
@@ -110,7 +110,7 @@
   "NM": 1
  },
  "by_release_status": {
-  "none stated": 341,
+  "none stated": 342,
   "parole": 71,
   "bail/bond": 67,
   "probation": 43,
@@ -121,7 +121,7 @@
  },
  "by_offense_type": {
   "homicide": 136,
-  "assault": 105,
+  "assault": 106,
   "drug offense": 51,
   "shooting": 43,
   "sexual assault": 42,
@@ -140,7 +140,7 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 391,
+  "violent": 392,
   "property": 75,
   "drug": 51,
   "other": 46,
@@ -234,6 +234,6 @@
   "2026-09": 35,
   "2026-10": 34,
   "2026-11": 22,
-  "2026-12": 2
+  "2026-12": 3
  }
 }

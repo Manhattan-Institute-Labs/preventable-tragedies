@@ -9702,7 +9702,7 @@
   "\"Baker Act\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 1
+   "gnews": 2
   },
   "\"Section 12\" psychiatric": {
    "gdelt": 0,
@@ -9732,7 +9732,7 @@
   "\"competency restoration\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 4
+   "gnews": 5
   },
   "\"crisis intervention team\" shooting": {
    "gdelt": 0,
@@ -9782,7 +9782,7 @@
   "\"history of mental illness\" arraigned": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 3
+   "gnews": 4
   },
   "\"history of mental illness\" standoff": {
    "gdelt": 0,
@@ -9802,7 +9802,7 @@
   "\"mental health issues\" \"charged with murder\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 3
+   "gnews": 5
   },
   "\"mental health issues\" \"wellness check\"": {
    "gdelt": 0,
@@ -9812,7 +9812,7 @@
   "\"mental health issues\" attack": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 12
   },
   "\"mother begged\" hospital \"mental\"": {
    "gdelt": 0,
@@ -9842,7 +9842,7 @@
   "\"off his medication\" stabbed": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"off his medication\" stabbing": {
    "gdelt": 0,
@@ -9867,7 +9867,7 @@
   "\"psychotic episode\" attack": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"psychotic episode\" standoff": {
    "gdelt": 0,
@@ -9877,12 +9877,12 @@
   "\"released from a psychiatric hospital\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"released from the hospital\" \"mental health\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 10
   },
   "\"released without follow-up\"": {
    "gdelt": 0,
@@ -9917,7 +9917,7 @@
   "delusional \"competency evaluation\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "delusional \"mental health evaluation\"": {
    "gdelt": 0,
@@ -9942,7 +9942,7 @@
   "schizophrenia attack": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 1
+   "gnews": 5
   },
   "schizophrenic \"competency evaluation\"": {
    "gdelt": 0,
