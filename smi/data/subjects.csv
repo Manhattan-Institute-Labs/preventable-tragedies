@@ -86,6 +86,7 @@ giudice_milania_FL,Milania Giudice,FL,INC-000076,1,1,2026-09-24,2026-09-24,1,,,p
 glenn_franklin_TX,Franklin Ray Glenn,TX,INC-000233,1,1,2026-11-30,2026-11-30,,,,prior_custody_release police_brought_for_eval prior_arrests crisis_call psych_medication mh_history,,
 gomer_cherish_UT,Cherish Christine Gomer,UT,INC-000161,1,1,2025-08-04,2025-08-04,5,1,1,prior_arrests mh_history,,124
 gonzales_corree_MA,Corree K. Gonzales,MA,INC-000136,1,1,2025-10-20,2025-10-20,,,,prior_arrests competency mh_history,,
+goree_claude_CA,Claude Goree,CA,INC-000243,1,1,2026-12-04,2026-12-04,,,,mh_history,bipolar disorder; schizophrenia,
 gosnell_taylor_SC,Taylor Gosnell,SC,INC-000091,1,1,2026-09-29,2026-09-29,,,,prior_hospital_discharge police_brought_for_eval prior_arrests crisis_call,,
 graham_henry_IL,Henry Graham,IL,INC-000113,1,1,2023-06,2023-06,,,,prior_arrests homeless mh_history,schizophrenia,
 grier_joseph_GA,Joseph Grier,GA,INC-000149,1,1,2024-06,2024-06,19,,,prior_arrests medication_lapse psych_medication mh_history diagnosis_named,bipolar disorder; schizophrenia,1000386
@@ -93,6 +94,7 @@ hamby_johnathan_GA,Johnathan Hamby,GA,INC-000006,1,1,2026-08-23,2026-08-23,30,,,
 hansen_lindsay_CA,Lindsay Hansen,CA,INC-000045,1,1,2026-09-11,2026-09-11,,,,prior_hospital_discharge psych_medication mh_history,bipolar disorder,
 harris_iesha_OH,Iesha Harris,OH,INC-000141,1,1,2026-03-02,2026-03-02,,,1,prior_custody_release prior_arrests treatment_refusal,bipolar disorder; mood disorder; personality disorder,
 hartman_glenn_FL,Glenn Stuart Hartman,FL,INC-000047,1,1,2026-09-13,2026-09-13,,,,police_brought_for_eval edp_call mh_history,,
+hawkins_randall_GA,Randall Hawkins,GA,INC-000247,1,1,2026-11-29,2026-11-29,,,,prior_hospital_discharge prior_custody_release prior_arrests mh_history,,
 hawkins_victor_OK,Victor Hawkins,OK,INC-000090,1,1,2026-04-07,2026-04-07,,,,prior_custody_release competency mh_history,,
 haynes_joseph_IL,Joseph Haynes,IL,INC-000214,1,1,2026-09-17,2026-09-17,,,,prior_custody_release prior_arrests,,
 hermesch_gary_KS,Gary Hermesch,KS,INC-000015,1,1,2025-04-03,2025-04-03,,,,police_brought_for_eval competency,,
@@ -144,6 +146,7 @@ mohassib_sayed_NY,Sayed Mohassib,NY,INC-000203,1,1,2026-10-30,2026-10-30,,,,prio
 morey_paul_MA,Paul Morey,MA,INC-000056,1,1,2026-09-10,2026-09-10,,,,competency crisis_call medication_lapse psych_medication mh_history diagnosis_named,bipolar disorder; post-traumatic stress disorder,
 morris_johnathan_PA,Johnathan Morris,PA,INC-000202,1,1,2023-02-06,2023-02-06,,,,police_brought_for_eval crisis_call family_sought_help mh_history diagnosis_named,schizophrenia; post-traumatic stress disorder; delusional disorder; bipolar disorder; schizoaffective disorder; cannabis use disorder,
 neal_jonah_TN,Jonah Neal,TN,INC-000022,1,1,2026-05-21,2026-05-21,,,,crisis_call family_sought_help,,
+neston_jadon_FL,Jadon Demal Neston,FL,INC-000250,1,1,2025-11-28,2025-11-28,,,,prior_hospital_discharge mh_history,,
 ogbodiegwu_benedict_TX,Benedict Chinedu Ogbodiegwu Jr.,TX,INC-000057,1,1,2026-09-07,2026-09-07,4,,,prior_custody_release prior_arrests competency,,
 page_edwin_NY,Edwin Page,NY,INC-000156,1,1,2025-04-25,2025-04-25,10,,,prior_arrests edp_call homeless mh_history,,1000681
 parks_christopher_AR,Christopher Wayne Parks,AR,INC-000078,1,1,2023-07-20,2023-07-20,,,,competency homeless mh_history,schizophrenia,
@@ -201,10 +204,12 @@ vazquez_nazario_OH,Nazario Vazquez,OH,INC-000104,1,1,2026-09-02,2026-09-02,,,,pr
 venegas_alex_FL,Alex Venegas,FL,INC-000199,1,1,2026-11-02,2026-11-02,,,,prior_hospital_discharge prior_custody_release edp_call mh_history,,
 voight_david_CA,David Voight,CA,INC-000083,1,1,2026-09-16,2026-09-16,,,,crisis_call family_sought_help,,
 vorst_seth_NE,Seth Vander Vorst,NE,INC-000133,1,1,2026-10-18,2026-10-18,1,,,prior_custody_release prior_police_contact prior_arrests crisis_call mh_history,,
+wagoner_kim_FL,Kim Wagoner,FL,INC-000249,1,1,2026-12-02,2026-12-02,,,,police_brought_for_eval,,
 walker_aaron_NY,Aaron Walker,NY,INC-000163,1,1,2025-09-24,2025-09-24,18,1,6,prior_custody_release prior_arrests homeless,,86
 walsh_corie_IL,Corie A. Walsh,IL,INC-000025,1,1,2026-09-04,2026-09-04,,,,crisis_call psych_medication mh_history,,
 watson_devon_MI,Devon Jason Watson,MI,INC-000066,1,1,2026-09-21,2026-09-21,,,,prior_hospital_discharge police_brought_for_eval aot crisis_call medication_lapse psych_medication homeless mh_history,,
 weatherall_naziyha_SC,Naziyha La'Nay Weatherall,SC,INC-000001,1,1,2026-04-22,2026-04-22,0,0,,prior_arrests competency crisis_call mh_history diagnosis_named,schizophrenia,
+whitaker_jason_IN,Jason Whitaker,IN,INC-000248,1,1,2025-03-15,2025-03-15,,,,prior_hospital_discharge crisis_call mh_history diagnosis_named,schizophrenia,
 williams_anthony_,Anthony Williams,,INC-000232,1,0,2025-11-01,2025-11-01,,,,prior_arrests psych_medication mh_history,schizophrenia,
 williams_vickie_FL,Vickie Williams,FL,INC-000072,1,1,2022-12-31,2022-12-31,,,,prior_arrests homeless diagnosis_named,schizophrenia,
 wiseman_andrew_SC,Andrew Wiseman,SC,INC-000069,1,1,2026-03,2026-03,,,,competency psych_medication,,
