@@ -1,4 +1,5 @@
 offender_key,offender_name,state,story_ids,incident_count,first_incident_date,last_incident_date,latest_prior_arrests,latest_prior_convictions,latest_prior_felony_convictions,qualifies_strict
+white_nathan_NY,Nathan White,NY,1002177 961 962,3,2025-11-07,2026-12-06,11,,,yes
 brown_tyler_MA,Tyler E. Brown IV,MA,2000036 2000034,2,2025-05-11,2026-05-11,1,2,1,no
 call_rex_ME,Rex Allen Call Jr.,ME,111 917,2,2025-11-13,2026-05-26,,20,,yes
 gooding_harold_NY,Harold Gooding,NY,642 1000737,2,2024-03-28,2025-04-30,134,,3,yes
@@ -537,6 +538,7 @@ vazquez_nazario_OH,Nazario Vazquez,OH,2000104,1,2026-09-02,2026-09-02,,,,no
 velasquez_rebecca_FL,Rebecca Dicara Velasquez,FL,849,1,2026-10-26,2026-10-26,,28,28,yes
 venegas_alex_FL,Alex Venegas,FL,2000199,1,2026-11-02,2026-11-02,,,,no
 voight_david_CA,David Voight,CA,2000083,1,2026-09-16,2026-09-16,,,,no
+wagoner_kim_FL,Kim Wagoner,FL,2000249,1,2026-12-02,2026-12-02,,,,no
 walker_aaron_NY,Aaron Walker,NY,2000163,1,2025-09-24,2025-09-24,18,1,6,yes
 walker_dynel_PA,Dynel Walker,PA,1001109,1,2025-08-06,2025-08-06,21,,,yes
 walker_michael_MI,Michael Jon Walker,MI,1001558,1,2016-10-02,2016-10-02,,,3,yes
@@ -549,7 +551,6 @@ weathers_steven_UT,Steven Ray Weathers,UT,1000710,1,2025-05-02,2025-05-02,114,53
 weaver_carl_MD,Carl Weaver,MD,893,1,2026-10-30,2026-10-30,14,,,yes
 webb_eugene_NY,Eugene Webb,NY,914,1,2020-01-10,2020-01-10,5,,,yes
 white_anthony_NY,Anthony White,NY,1000960,1,2025-05-15,2025-05-15,254,,,yes
-white_nathan_NY,Nathan White,NY,1002177,1,2025-11-07,2025-11-07,7,,,yes
 whitebird_daniel_MN,Daniel Benz (legally changed name: Danielle Marie Whitebird),MN,1003063,1,2026-06-03,2026-06-03,,4,4,yes
 whitfield_randy_FL,Randy Thomas Whitfield,FL,1002392,1,2026-02-23,2026-02-23,,16,16,yes
 wilkerson_adrian_MI,Adrian Wilkerson,MI,263,1,2025-02-16,2025-02-16,,3,3,yes

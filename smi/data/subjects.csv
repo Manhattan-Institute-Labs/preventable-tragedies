@@ -204,7 +204,7 @@ vazquez_nazario_OH,Nazario Vazquez,OH,INC-000104,1,1,2026-09-02,2026-09-02,,,,pr
 venegas_alex_FL,Alex Venegas,FL,INC-000199,1,1,2026-11-02,2026-11-02,,,,prior_hospital_discharge prior_custody_release edp_call mh_history,,
 voight_david_CA,David Voight,CA,INC-000083,1,1,2026-09-16,2026-09-16,,,,crisis_call family_sought_help,,
 vorst_seth_NE,Seth Vander Vorst,NE,INC-000133,1,1,2026-10-18,2026-10-18,1,,,prior_custody_release prior_police_contact prior_arrests crisis_call mh_history,,
-wagoner_kim_FL,Kim Wagoner,FL,INC-000249,1,1,2026-12-02,2026-12-02,,,,police_brought_for_eval,,
+wagoner_kim_FL,Kim Wagoner,FL,INC-000249,1,1,2026-12-02,2026-12-02,,,,police_brought_for_eval crisis_call,,
 walker_aaron_NY,Aaron Walker,NY,INC-000163,1,1,2025-09-24,2025-09-24,18,1,6,prior_custody_release prior_arrests homeless,,86
 walsh_corie_IL,Corie A. Walsh,IL,INC-000025,1,1,2026-09-04,2026-09-04,,,,crisis_call psych_medication mh_history,,
 watson_devon_MI,Devon Jason Watson,MI,INC-000066,1,1,2026-09-21,2026-09-21,,,,prior_hospital_discharge police_brought_for_eval aot crisis_call medication_lapse psych_medication homeless mh_history,,
