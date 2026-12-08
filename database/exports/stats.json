@@ -1,22 +1,22 @@
 {
  "updated": "2026-12-08",
- "stories": 616,
- "stories_strict": 487,
+ "stories": 619,
+ "stories_strict": 491,
  "by_category": {
-  "violent": 165,
+  "violent": 166,
   "smi": 159,
-  "unclassified": 147,
-  "petty": 145
+  "unclassified": 148,
+  "petty": 146
  },
- "offenders": 574,
+ "offenders": 577,
  "offenders_multiple_incidents": 12,
  "by_state": {
-  "NY": 138,
+  "NY": 139,
   "FL": 71,
   "CA": 43,
   "TX": 28,
   "MI": 26,
-  "IL": 24,
+  "IL": 25,
   "MA": 23,
   "OH": 20,
   "NC": 19,
@@ -25,7 +25,7 @@
   "GA": 14,
   "PA": 13,
   "MN": 13,
-  "AR": 11,
+  "AR": 12,
   "SC": 11,
   "LA": 10,
   "NV": 10,
@@ -61,20 +61,20 @@
   "NM": 1
  },
  "by_state_strict": {
-  "NY": 121,
+  "NY": 122,
   "FL": 54,
   "CA": 31,
   "TX": 24,
   "MI": 20,
+  "IL": 19,
   "WA": 18,
-  "IL": 18,
   "NC": 15,
   "UT": 14,
+  "MN": 13,
   "MA": 12,
-  "MN": 12,
   "GA": 12,
   "OH": 11,
-  "AR": 9,
+  "AR": 10,
   "LA": 9,
   "NV": 9,
   "SC": 8,
@@ -110,9 +110,9 @@
   "NM": 1
  },
  "by_release_status": {
-  "none stated": 350,
-  "parole": 72,
-  "bail/bond": 67,
+  "none stated": 351,
+  "parole": 73,
+  "bail/bond": 68,
   "probation": 44,
   "early release": 36,
   "supervised release": 30,
@@ -120,7 +120,7 @@
   "charges dropped": 2
  },
  "by_offense_type": {
-  "homicide": 140,
+  "homicide": 141,
   "assault": 109,
   "drug offense": 52,
   "shooting": 46,
@@ -129,7 +129,7 @@
   "burglary": 29,
   "theft/larceny": 27,
   "weapons offense": 22,
-  "robbery": 20,
+  "robbery": 22,
   "DUI/vehicular": 19,
   "child abuse": 12,
   "fraud": 9,
@@ -140,7 +140,7 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 403,
+  "violent": 406,
   "property": 76,
   "drug": 52,
   "other": 46,
@@ -222,7 +222,7 @@
   "2025-09": 11,
   "2025-10": 20,
   "2025-11": 19,
-  "2025-12": 12,
+  "2025-12": 13,
   "2026-01": 15,
   "2026-02": 15,
   "2026-03": 24,
@@ -233,7 +233,7 @@
   "2026-08": 32,
   "2026-09": 35,
   "2026-10": 34,
-  "2026-11": 24,
-  "2026-12": 12
+  "2026-11": 25,
+  "2026-12": 13
  }
 }
