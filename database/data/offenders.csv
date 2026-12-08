@@ -1,4 +1,5 @@
 offender_key,offender_name,state,story_ids,incident_count,first_incident_date,last_incident_date,latest_prior_arrests,latest_prior_convictions,latest_prior_felony_convictions,qualifies_strict
+rodriguez_jesdel_MN,Jesdel Rabin Nicholas-Rodriguez,MN,965 966 969 968,4,2026-12-06,2026-12-07,,11,1,yes
 white_nathan_NY,Nathan White,NY,1002177 961 962,3,2025-11-07,2026-12-06,11,,,yes
 brown_tyler_MA,Tyler E. Brown IV,MA,2000036 2000034,2,2025-05-11,2026-05-11,1,2,1,no
 call_rex_ME,Rex Allen Call Jr.,ME,111 917,2,2025-11-13,2026-05-26,,20,,yes
@@ -41,6 +42,7 @@ baxter_david_MA,David Baxter,MA,1001204,1,2025-08-22,2025-08-22,47,,,yes
 beck_demetrius_GA,Demetrius Beck,GA,800,1,2022-07-26,2022-07-26,10,,,yes
 beckum_johnelle_NY,Johnelle Beckum,NY,1000755,1,2025-05-14,2025-05-14,13,,,yes
 bell_kevin_NY,Kevin Bell,NY,1002777,1,2026-04-14,2026-04-14,9,,,yes
+bell_tyamie_NY,Tyamie Bell,NY,971,1,2026-05-12,2026-05-12,,4,4,yes
 benitez_christopher_NY,Christopher Benitez,NY,1000403,1,2025-02-25,2025-02-25,16,,,yes
 bennett_raymond_AR,Raymond Edward Bennett,AR,1002732,1,,,3,3,3,yes
 benton_amanda_LA,Amanda Benton,LA,2000210,1,2022-06-05,2022-06-05,,,,no
@@ -379,6 +381,7 @@ nealy_joshua_OR,Joshua Cory Nealy,OR,61,1,2023-01,2023-01,166,55,7,yes
 negron_ivan_NY,Ivan Negron,NY,1002247,1,2026-01-19,2026-01-19,5,,,yes
 negron_randy_NY,Randy Negron,NY,72,1,2026-04-25,2026-04-25,11,,1,yes
 nelson_frederick_NY,Frederick Nelson,NY,877,1,2016-01-01,2016-01-01,35,27,8,yes
+nicholas_jesdel_MN,Jesdel Rabin Rodriguez Nicholas,MN,970,1,2026-12-06,2026-12-06,,11,,yes
 nieves_joel_NY,Joel Nieves,NY,1001616,1,2025-09-22,2025-09-22,10,,,yes
 noisey_shawn_WA,Shawn Noisey,WA,721,1,2022-06-08,2022-06-08,,14,14,yes
 nuzman_justin_UT,Justin Erin Nuzman,UT,1000445,1,2024-12-26,2024-12-26,22,14,,yes
