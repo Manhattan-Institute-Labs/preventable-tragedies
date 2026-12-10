@@ -1,5 +1,6 @@
 offender_key,offender_name,state,story_ids,incident_count,first_incident_date,last_incident_date,latest_prior_arrests,latest_prior_convictions,latest_prior_felony_convictions,qualifies_strict
 rodriguez_jesdel_MN,Jesdel Rabin Nicholas-Rodriguez,MN,965 966 969 968,4,2026-12-06,2026-12-07,,11,1,yes
+lee_tommie_FL,Tommie Lee,FL,978 983 982,3,2026-12-08,2026-12-09,,5,,yes
 white_nathan_NY,Nathan White,NY,1002177 961 962,3,2025-11-07,2026-12-06,11,,,yes
 brown_tyler_MA,Tyler E. Brown IV,MA,2000036 2000034,2,2025-05-11,2026-05-11,1,2,1,no
 call_rex_ME,Rex Allen Call Jr.,ME,111 917,2,2025-11-13,2026-05-26,,20,,yes
@@ -381,7 +382,7 @@ nealy_joshua_OR,Joshua Cory Nealy,OR,61,1,2023-01,2023-01,166,55,7,yes
 negron_ivan_NY,Ivan Negron,NY,1002247,1,2026-01-19,2026-01-19,5,,,yes
 negron_randy_NY,Randy Negron,NY,72,1,2026-04-25,2026-04-25,11,,1,yes
 nelson_frederick_NY,Frederick Nelson,NY,877,1,2016-01-01,2016-01-01,35,27,8,yes
-nicholas_jesdel_MN,Jesdel Rabin Rodriguez Nicholas,MN,970,1,2026-12-06,2026-12-06,,11,,yes
+nicholas_jesdel_MN,Jesdel Rabin Rodriguez Nicholas,MN,970,1,2026-12-06,2026-12-06,11,11,,yes
 nieves_joel_NY,Joel Nieves,NY,1001616,1,2025-09-22,2025-09-22,10,,,yes
 noisey_shawn_WA,Shawn Noisey,WA,721,1,2022-06-08,2022-06-08,,14,14,yes
 nuzman_justin_UT,Justin Erin Nuzman,UT,1000445,1,2024-12-26,2024-12-26,22,14,,yes
@@ -389,6 +390,7 @@ ogbodiegwu_benedict_TX,Benedict Chinedu Ogbodiegwu Jr.,TX,2000057,1,2026-09-07,2
 oliver_corey_AL,Corey Oliver,AL,177,1,2018,2018,40,,10,yes
 olson_joshua_NV,Joshua Olson,NV,879,1,2022-04-15,2022-04-15,6,,,yes
 ortiz_andrial_MI,Andrial Ortiz,MI,1001157,1,2024-04-10,2024-04-10,,,3,yes
+osman_hamza_WA,Hamza Abdullahi Osman,WA,980,1,2026-10-28,2026-10-28,,7,5,yes
 oswald_joseph_FL,Joseph Oswald,FL,862,1,2026-10-26,2026-10-26,14,,,yes
 otero_jesse_CA,Jesse Leonardo Otero,CA,407,1,2023-12-08,2023-12-08,90,,,yes
 outing_eddie_FL,Eddie Lee Outing,FL,1003727,1,2025,2025,12,,,yes
