@@ -1,151 +1,4 @@
 {
- "2026-09-10": {
-  "\"arrested\" \"times before\"": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 60
-  },
-  "\"arrests\" \"criminal history\" charged": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 93
-  },
-  "\"career criminal\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"cashless bail\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 67
-  },
-  "\"charges dropped\" arrested again": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 61
-  },
-  "\"criminal record\" arrested again": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 71
-  },
-  "\"extensive criminal history\"": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"felony convictions\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"free on bond\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"habitual offender\" charged": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"lengthy criminal history\"": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"long criminal history\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"no bail\" arrested again": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 53
-  },
-  "\"on parole\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"on probation\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"out on bail\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"out on bond\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"pretrial release\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"previously convicted\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"prior arrests\" charged": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"prior convictions\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"prior convictions\" charged": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"prolific offender\"": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"released early\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"released on bond\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"released without bail\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"repeat offender\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"repeat offender\" charged": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  },
-  "\"supervised release\" arrested": {
-   "gdelt": 0,
-   "gdelt_capped": false,
-   "gnews": 100
-  }
- },
  "2026-09-11": {
   "\"arrested\" \"times before\"": {
    "gdelt": 0,
@@ -13227,6 +13080,153 @@
    "gdelt": 0,
    "gdelt_capped": false,
    "gnews": 30
+  }
+ },
+ "2026-12-11": {
+  "\"arrested\" \"times before\"": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 14
+  },
+  "\"arrests\" \"criminal history\" charged": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 8
+  },
+  "\"career criminal\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 9
+  },
+  "\"cashless bail\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 0
+  },
+  "\"charges dropped\" arrested again": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 5
+  },
+  "\"criminal record\" arrested again": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 9
+  },
+  "\"extensive criminal history\"": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 27
+  },
+  "\"felony convictions\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 36
+  },
+  "\"free on bond\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 8
+  },
+  "\"habitual offender\" charged": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 9
+  },
+  "\"lengthy criminal history\"": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 7
+  },
+  "\"long criminal history\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 3
+  },
+  "\"no bail\" arrested again": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 7
+  },
+  "\"on parole\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 19
+  },
+  "\"on probation\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 62
+  },
+  "\"out on bail\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 12
+  },
+  "\"out on bond\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 16
+  },
+  "\"pretrial release\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 10
+  },
+  "\"previously convicted\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 10
+  },
+  "\"prior arrests\" charged": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 22
+  },
+  "\"prior convictions\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 24
+  },
+  "\"prior convictions\" charged": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 26
+  },
+  "\"prolific offender\"": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 1
+  },
+  "\"released early\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 12
+  },
+  "\"released on bond\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 47
+  },
+  "\"released without bail\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 8
+  },
+  "\"repeat offender\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 19
+  },
+  "\"repeat offender\" charged": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 21
+  },
+  "\"supervised release\" arrested": {
+   "gdelt": 0,
+   "gdelt_capped": false,
+   "gnews": 41
   }
  }
 }

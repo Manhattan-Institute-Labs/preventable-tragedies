@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-10",
- "stories": 624,
- "stories_strict": 495,
+ "updated": "2026-12-11",
+ "stories": 630,
+ "stories_strict": 499,
  "by_category": {
-  "violent": 168,
-  "smi": 160,
-  "unclassified": 150,
-  "petty": 146
+  "violent": 169,
+  "smi": 162,
+  "unclassified": 152,
+  "petty": 147
  },
- "offenders": 579,
- "offenders_multiple_incidents": 13,
+ "offenders": 582,
+ "offenders_multiple_incidents": 14,
  "by_state": {
   "NY": 139,
-  "FL": 74,
-  "CA": 43,
+  "FL": 76,
+  "CA": 44,
   "TX": 28,
   "MI": 26,
-  "IL": 25,
-  "MA": 23,
+  "IL": 26,
+  "MA": 24,
   "WA": 20,
   "OH": 20,
   "NC": 19,
+  "GA": 15,
   "UT": 14,
-  "GA": 14,
   "PA": 13,
   "MN": 13,
   "AR": 12,
@@ -62,12 +62,12 @@
  },
  "by_state_strict": {
   "NY": 122,
-  "FL": 57,
-  "CA": 31,
+  "FL": 59,
+  "CA": 32,
   "TX": 24,
   "MI": 20,
+  "IL": 20,
   "WA": 19,
-  "IL": 19,
   "NC": 15,
   "UT": 14,
   "MN": 13,
@@ -110,17 +110,17 @@
   "NM": 1
  },
  "by_release_status": {
-  "none stated": 352,
+  "none stated": 357,
   "parole": 73,
   "bail/bond": 69,
   "probation": 47,
   "early release": 36,
   "supervised release": 30,
-  "pretrial release": 15,
+  "pretrial release": 16,
   "charges dropped": 2
  },
  "by_offense_type": {
-  "homicide": 141,
+  "homicide": 144,
   "assault": 112,
   "drug offense": 52,
   "shooting": 46,
@@ -128,7 +128,7 @@
   "other": 42,
   "burglary": 29,
   "theft/larceny": 27,
-  "weapons offense": 22,
+  "weapons offense": 23,
   "robbery": 22,
   "DUI/vehicular": 19,
   "child abuse": 12,
@@ -140,11 +140,11 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 410,
+  "violent": 413,
   "property": 76,
   "drug": 52,
   "other": 46,
-  "weapons": 22
+  "weapons": 23
  },
  "by_month": {
   "2009-05": 1,
@@ -224,7 +224,7 @@
   "2025-11": 19,
   "2025-12": 13,
   "2026-01": 15,
-  "2026-02": 15,
+  "2026-02": 16,
   "2026-03": 24,
   "2026-04": 26,
   "2026-05": 29,
@@ -234,6 +234,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 26,
-  "2026-12": 16
+  "2026-12": 20
  }
 }
