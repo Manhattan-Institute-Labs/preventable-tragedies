@@ -200,7 +200,7 @@ thomas_eddie_FL,Eddie Thomas,FL,INC-000158,1,1,2025-05-15,2025-05-15,9,,,prior_c
 thomas_jyrell_NY,Jyrell Thomas,NY,INC-000096,1,1,2026-09-25,2026-09-25,1,,,police_brought_for_eval prior_arrests edp_call,,
 thomas_kegan_NY,Kegan Thomas,NY,INC-000144,1,1,2026-07-25,2026-07-25,,,,police_brought_for_eval crisis_call mh_history,,
 thompson_scott_NV,Scott Thompson,NV,INC-000082,1,1,2026-09-18,2026-09-18,,,,prior_hospital_discharge crisis_call,,
-togochog_temulun_MI,Temulun Togochog,MI,INC-000196,1,1,2026-11-03,2026-11-03,,,,prior_hospital_discharge psych_medication,schizophrenia; bipolar disorder,
+togochog_temulun_MI,Temulun Togochog,MI,INC-000196,1,1,2026-11-03,2026-11-03,,,,prior_hospital_discharge psych_medication mh_history,schizophrenia; bipolar disorder,
 upham_william_FL,William L. Upham,FL,INC-000138,1,1,2026-07-16,2026-07-16,,,,prior_hospital_discharge police_brought_for_eval competency crisis_call,,
 vangrinsven_troy_WI,Troy VanGrinsven,WI,INC-000020,1,1,2020-03-31,2020-03-31,,,,competency psych_medication mh_history,,
 vazquez_nazario_OH,Nazario Vazquez,OH,INC-000104,1,1,2026-09-02,2026-09-02,,,,prior_hospital_discharge police_brought_for_eval crisis_call,,
