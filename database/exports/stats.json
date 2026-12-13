@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12",
- "stories": 631,
- "stories_strict": 500,
+ "updated": "2026-12-13",
+ "stories": 632,
+ "stories_strict": 501,
  "by_category": {
   "violent": 169,
   "smi": 162,
   "unclassified": 153,
-  "petty": 147
+  "petty": 148
  },
- "offenders": 583,
+ "offenders": 584,
  "offenders_multiple_incidents": 14,
  "by_state": {
   "NY": 139,
@@ -44,12 +44,12 @@
   "IN": 4,
   "CO": 4,
   "AZ": 4,
+  "WI": 3,
   "OK": 3,
   "NH": 3,
   "KY": 3,
   "RI": 3,
   "AL": 2,
-  "WI": 2,
   "AK": 2,
   "NJ": 2,
   "MO": 2,
@@ -107,10 +107,11 @@
   "ID": 1,
   "GU": 1,
   "DC": 1,
-  "NM": 1
+  "NM": 1,
+  "WI": 1
  },
  "by_release_status": {
-  "none stated": 357,
+  "none stated": 358,
   "parole": 73,
   "bail/bond": 69,
   "probation": 48,
@@ -130,7 +131,7 @@
   "theft/larceny": 27,
   "weapons offense": 23,
   "robbery": 22,
-  "DUI/vehicular": 19,
+  "DUI/vehicular": 20,
   "child abuse": 12,
   "vehicle theft": 10,
   "fraud": 9,
@@ -143,7 +144,7 @@
   "violent": 413,
   "property": 77,
   "drug": 52,
-  "other": 46,
+  "other": 47,
   "weapons": 23
  },
  "by_month": {
@@ -234,6 +235,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 26,
-  "2026-12": 21
+  "2026-12": 22
  }
 }
