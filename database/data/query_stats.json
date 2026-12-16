@@ -13086,17 +13086,17 @@
   "\"arrested\" \"times before\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 23
+   "gnews": 25
   },
   "\"arrests\" \"criminal history\" charged": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 8
   },
   "\"career criminal\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 13
   },
   "\"cashless bail\" arrested": {
    "gdelt": 0,
@@ -13111,102 +13111,102 @@
   "\"criminal record\" arrested again": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 15
+   "gnews": 12
   },
   "\"extensive criminal history\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 9
+   "gnews": 10
   },
   "\"felony convictions\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 18
+   "gnews": 22
   },
   "\"free on bond\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 8
+   "gnews": 7
   },
   "\"habitual offender\" charged": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 9
+   "gnews": 8
   },
   "\"lengthy criminal history\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 10
+   "gnews": 9
   },
   "\"long criminal history\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 5
+   "gnews": 4
   },
   "\"no bail\" arrested again": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 2
+   "gnews": 4
   },
   "\"on parole\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 18
+   "gnews": 20
   },
   "\"on probation\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 31
+   "gnews": 47
   },
   "\"out on bail\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 15
+   "gnews": 17
   },
   "\"out on bond\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 17
+   "gnews": 18
   },
   "\"pretrial release\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 21
+   "gnews": 27
   },
   "\"previously convicted\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 13
+   "gnews": 15
   },
   "\"prior arrests\" charged": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 8
   },
   "\"prior convictions\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 11
+   "gnews": 13
   },
   "\"prior convictions\" charged": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 11
+   "gnews": 14
   },
   "\"prolific offender\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 6
+   "gnews": 10
   },
   "\"released early\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 7
+   "gnews": 8
   },
   "\"released on bond\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 22
+   "gnews": 24
   },
   "\"released without bail\" arrested": {
    "gdelt": 0,
@@ -13216,17 +13216,17 @@
   "\"repeat offender\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 6
+   "gnews": 11
   },
   "\"repeat offender\" charged": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 14
+   "gnews": 23
   },
   "\"supervised release\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 12
+   "gnews": 20
   }
  }
 }

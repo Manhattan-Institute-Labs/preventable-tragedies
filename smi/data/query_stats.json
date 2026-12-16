@@ -12584,12 +12584,12 @@
   "\"Baker Act\" arrested": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"Section 12\" psychiatric": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"assisted outpatient treatment\" OR \"Kendra's Law\"": {
    "gdelt": 0,
@@ -12604,22 +12604,22 @@
   "\"bipolar disorder\" arraigned": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"bipolar disorder\" stabbed": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"competency restoration\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 2
+   "gnews": 0
   },
   "\"crisis intervention team\" shooting": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "\"denied a bed\" psychiatric": {
    "gdelt": 0,
@@ -12634,7 +12634,7 @@
   "\"emotionally disturbed person\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 6
+   "gnews": 10
   },
   "\"emotionally disturbed\" \"shot by police\"": {
    "gdelt": 0,
@@ -12664,7 +12664,7 @@
   "\"history of mental illness\" arraigned": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 3
+   "gnews": 5
   },
   "\"history of mental illness\" standoff": {
    "gdelt": 0,
@@ -12679,12 +12679,12 @@
   "\"involuntary commitment\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 2
+   "gnews": 6
   },
   "\"mental health issues\" \"charged with murder\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 2
+   "gnews": 4
   },
   "\"mental health issues\" \"wellness check\"": {
    "gdelt": 0,
@@ -12694,7 +12694,7 @@
   "\"mental health issues\" attack": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 9
+   "gnews": 14
   },
   "\"mother begged\" hospital \"mental\"": {
    "gdelt": 0,
@@ -12764,7 +12764,7 @@
   "\"released from the hospital\" \"mental health\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 5
+   "gnews": 0
   },
   "\"released without follow-up\"": {
    "gdelt": 0,
@@ -12814,7 +12814,7 @@
   "schizophrenia \"mental health evaluation\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 1
+   "gnews": 0
   },
   "schizophrenia \"wellness check\"": {
    "gdelt": 0,
@@ -12829,12 +12829,12 @@
   "schizophrenic \"competency evaluation\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "schizophrenic \"unfit to stand trial\"": {
    "gdelt": 0,
    "gdelt_capped": false,
-   "gnews": 0
+   "gnews": 1
   },
   "schizophrenic stabbing": {
    "gdelt": 0,

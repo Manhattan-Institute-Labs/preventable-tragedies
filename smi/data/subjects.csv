@@ -146,6 +146,7 @@ mcalister_troy_CA,Troy McAlister,CA,INC-000147,1,1,2020-12-31,2020-12-31,,,,prio
 mccaulley_jamar_AL,Jamar McCaulley,AL,INC-000143,1,1,2026-10-15,2026-10-15,,,,diagnosis_named,schizophrenia; bipolar disorder,
 mccollister_tony_OH,Tony McCollister,OH,INC-000097,1,1,2026-09-28,2026-09-28,,,,prior_arrests mh_history,,
 mcmaster_jeffrey_CA,Jeffrey McMaster Jr.,CA,INC-000173,1,1,2026-02-03,2026-02-03,,,3,prior_custody_release prior_police_contact prior_arrests competency,,1002280
+miller_ivan_UT,Ivan Miller,UT,INC-000265,1,1,2026-03-04,2026-03-04,,,,competency mh_history,schizophrenia,
 miller_jonathan_NC,Jonathan Miller,NC,INC-000188,1,1,2026-10-28,2026-10-28,,,,edp_call crisis_call,,
 mohassib_sayed_NY,Sayed Mohassib,NY,INC-000203,1,1,2026-10-30,2026-10-30,,,,prior_hospital_discharge police_brought_for_eval prior_police_contact prior_arrests crisis_call family_sought_help psych_medication mh_history,,
 morey_paul_MA,Paul Morey,MA,INC-000056,1,1,2026-09-10,2026-09-10,,,,competency crisis_call medication_lapse psych_medication mh_history diagnosis_named,bipolar disorder; post-traumatic stress disorder,
