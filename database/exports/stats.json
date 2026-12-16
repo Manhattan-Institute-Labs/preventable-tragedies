@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-15",
- "stories": 636,
- "stories_strict": 503,
+ "updated": "2026-12-16",
+ "stories": 639,
+ "stories_strict": 504,
  "by_category": {
   "violent": 169,
-  "smi": 164,
+  "smi": 167,
   "unclassified": 154,
   "petty": 149
  },
- "offenders": 588,
+ "offenders": 591,
  "offenders_multiple_incidents": 14,
  "by_state": {
-  "NY": 139,
+  "NY": 140,
   "FL": 77,
   "CA": 44,
   "TX": 28,
@@ -21,8 +21,8 @@
   "NC": 20,
   "WA": 20,
   "OH": 20,
+  "UT": 15,
   "GA": 15,
-  "UT": 14,
   "PA": 13,
   "MN": 13,
   "AR": 12,
@@ -34,12 +34,12 @@
   "KS": 7,
   "MD": 6,
   "HI": 6,
+  "AZ": 6,
   "VT": 5,
   "ND": 5,
   "ME": 5,
   "TN": 5,
   "NE": 5,
-  "AZ": 5,
   "WY": 4,
   "OR": 4,
   "IN": 4,
@@ -61,7 +61,7 @@
   "NM": 1
  },
  "by_state_strict": {
-  "NY": 122,
+  "NY": 123,
   "FL": 60,
   "CA": 32,
   "TX": 24,
@@ -111,18 +111,18 @@
   "WI": 1
  },
  "by_release_status": {
-  "none stated": 360,
-  "parole": 73,
+  "none stated": 361,
+  "parole": 74,
   "bail/bond": 69,
-  "probation": 49,
+  "probation": 50,
   "early release": 37,
   "supervised release": 30,
   "pretrial release": 16,
   "charges dropped": 2
  },
  "by_offense_type": {
-  "homicide": 145,
-  "assault": 113,
+  "homicide": 146,
+  "assault": 115,
   "drug offense": 52,
   "shooting": 46,
   "sexual assault": 42,
@@ -141,7 +141,7 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 416,
+  "violent": 419,
   "property": 78,
   "drug": 52,
   "other": 47,
@@ -220,7 +220,7 @@
   "2025-06": 13,
   "2025-07": 18,
   "2025-08": 9,
-  "2025-09": 11,
+  "2025-09": 12,
   "2025-10": 20,
   "2025-11": 19,
   "2025-12": 13,
@@ -235,6 +235,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 26,
-  "2026-12": 24
+  "2026-12": 26
  }
 }
