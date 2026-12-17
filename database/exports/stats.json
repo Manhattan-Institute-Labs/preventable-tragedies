@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16",
- "stories": 640,
- "stories_strict": 504,
+ "updated": "2026-12-17",
+ "stories": 646,
+ "stories_strict": 508,
  "by_category": {
+  "smi": 170,
   "violent": 169,
-  "smi": 168,
-  "unclassified": 154,
-  "petty": 149
+  "unclassified": 155,
+  "petty": 152
  },
- "offenders": 592,
- "offenders_multiple_incidents": 14,
+ "offenders": 595,
+ "offenders_multiple_incidents": 15,
  "by_state": {
   "NY": 140,
   "FL": 77,
@@ -23,16 +23,16 @@
   "OH": 20,
   "UT": 16,
   "GA": 15,
+  "SC": 13,
   "PA": 13,
   "MN": 13,
   "AR": 12,
-  "SC": 11,
   "LA": 10,
   "NV": 10,
+  "MD": 9,
   "CT": 8,
   "VA": 8,
   "KS": 7,
-  "MD": 6,
   "HI": 6,
   "AZ": 6,
   "VT": 5,
@@ -54,11 +54,11 @@
   "NJ": 2,
   "ID": 2,
   "MO": 2,
+  "NM": 2,
   "WV": 1,
   "DE": 1,
   "GU": 1,
-  "DC": 1,
-  "NM": 1
+  "DC": 1
  },
  "by_state_strict": {
   "NY": 123,
@@ -77,14 +77,14 @@
   "AR": 10,
   "LA": 9,
   "NV": 9,
-  "SC": 8,
+  "SC": 9,
   "CT": 7,
+  "MD": 7,
   "VA": 7,
   "ME": 5,
   "PA": 5,
   "VT": 4,
   "WY": 4,
-  "MD": 4,
   "OR": 4,
   "TN": 4,
   "CO": 4,
@@ -111,26 +111,26 @@
   "WI": 1
  },
  "by_release_status": {
-  "none stated": 362,
+  "none stated": 364,
   "parole": 74,
   "bail/bond": 69,
-  "probation": 50,
+  "probation": 53,
   "early release": 37,
   "supervised release": 30,
-  "pretrial release": 16,
+  "pretrial release": 17,
   "charges dropped": 2
  },
  "by_offense_type": {
   "homicide": 147,
-  "assault": 115,
+  "assault": 116,
   "drug offense": 52,
   "shooting": 46,
+  "other": 43,
   "sexual assault": 42,
-  "other": 42,
   "burglary": 30,
   "theft/larceny": 28,
+  "robbery": 25,
   "weapons offense": 23,
-  "robbery": 22,
   "DUI/vehicular": 20,
   "child abuse": 12,
   "vehicle theft": 10,
@@ -141,8 +141,8 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 420,
-  "property": 78,
+  "violent": 424,
+  "property": 79,
   "drug": 52,
   "other": 47,
   "weapons": 23
@@ -230,11 +230,11 @@
   "2026-04": 26,
   "2026-05": 29,
   "2026-06": 15,
-  "2026-07": 32,
+  "2026-07": 33,
   "2026-08": 32,
   "2026-09": 35,
   "2026-10": 35,
-  "2026-11": 26,
-  "2026-12": 26
+  "2026-11": 28,
+  "2026-12": 29
  }
 }

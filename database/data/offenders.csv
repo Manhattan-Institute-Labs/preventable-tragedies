@@ -1,5 +1,6 @@
 offender_key,offender_name,state,story_ids,incident_count,first_incident_date,last_incident_date,latest_prior_arrests,latest_prior_convictions,latest_prior_felony_convictions,qualifies_strict
 rodriguez_jesdel_MN,Jesdel Rabin Nicholas-Rodriguez,MN,965 966 969 968,4,2026-12-06,2026-12-07,,11,1,yes
+boston_maurice_MD,Maurice Boston,MD,1022 1024 1023,3,2026-11-12,2026-12-09,6,,,yes
 lee_tommie_FL,Tommie Lee,FL,978 983 982,3,2026-12-08,2026-12-09,,5,,yes
 white_nathan_NY,Nathan White,NY,1002177 961 962,3,2025-11-07,2026-12-06,11,,,yes
 brown_tyler_MA,Tyler E. Brown IV,MA,2000036 2000034,2,2025-05-11,2026-05-11,1,2,1,no
@@ -72,6 +73,7 @@ brents_mark_FL,Mark Brents,FL,702,1,2024-08-21,2024-08-21,74,,,yes
 brien_william_MA,William O'Brien,MA,2000053,1,2023-05-20,2023-05-20,,1,1,no
 brimmage_rashid_NY,Rashid Brimmage,NY,2000184,1,2020-06-12,2020-06-12,100,,,yes
 brock_paul_AR,Paul W. Brock,AR,1002564,1,2026-02-12,2026-02-12,,5,,yes
+brosia_kwmane_SC,KwMane Brosia,SC,1020,1,2026-12-09,2026-12-09,19,,,yes
 brown_deaveon_FL,Deaveon Jaquan Brown,FL,840,1,2026-10-09,2026-10-09,,7,7,yes
 brown_decarlos_NC,Decarlos Brown Jr.,NC,2000162,1,2025-08-22,2025-08-22,14,,1,yes
 brown_james_OH,James Brown,OH,1002137,1,2025-12-25,2025-12-25,40,,,yes
@@ -419,6 +421,7 @@ payne_phillip_NY,Phillip Payne,NY,1001505,1,2017,2017,12,,,yes
 pea_fale_WA,Fale Vaigalepa Pea,WA,1002062,1,2025-12-03,2025-12-03,8,,1,yes
 pearson_anthony_CA,Anthony Pearson,CA,1002496,1,2025-05,2025-05,,,15,yes
 pendergrass_maliki_MI,Maliki Pendergrass,MI,1002256,1,2026-01-22,2026-01-22,,2,3,yes
+perez_lucas_NM,Lucas Perez,NM,2000267,1,2026-12-10,2026-12-10,,1,,no
 petty_charles_FL,Charles Daniel Petty III,FL,2000245,1,2026-12-01,2026-12-01,0,,,no
 pfister_kristoffer_CA,Kristoffer Hans Pfister,CA,2000070,1,2026-09-16,2026-09-16,,5,,yes
 piersoll_jonathan_OH,Jonathan Piersoll,OH,1001920,1,2025-11-05,2025-11-05,,7,2,yes
