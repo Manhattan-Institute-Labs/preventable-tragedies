@@ -455,5 +455,13 @@
   "gdelt": false,
   "claude": true,
   "new_articles": 7
+ },
+ {
+  "start": "2026-12-19T15:46:20",
+  "end": "2026-12-20T15:46:20",
+  "run": "2026-12-20T15:47:46",
+  "gdelt": false,
+  "claude": true,
+  "new_articles": 4
  }
 ]

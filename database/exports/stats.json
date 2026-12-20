@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19",
- "stories": 655,
- "stories_strict": 511,
+ "updated": "2026-12-20",
+ "stories": 657,
+ "stories_strict": 513,
  "by_category": {
   "smi": 176,
   "violent": 170,
-  "unclassified": 157,
-  "petty": 152
+  "unclassified": 158,
+  "petty": 153
  },
- "offenders": 603,
+ "offenders": 605,
  "offenders_multiple_incidents": 15,
  "by_state": {
-  "NY": 141,
+  "NY": 143,
   "FL": 77,
   "CA": 44,
   "TX": 28,
@@ -62,7 +62,7 @@
   "DC": 1
  },
  "by_state_strict": {
-  "NY": 124,
+  "NY": 126,
   "FL": 60,
   "CA": 32,
   "TX": 24,
@@ -113,7 +113,7 @@
   "WI": 1
  },
  "by_release_status": {
-  "none stated": 369,
+  "none stated": 371,
   "parole": 75,
   "bail/bond": 70,
   "probation": 54,
@@ -131,8 +131,8 @@
   "sexual assault": 42,
   "burglary": 30,
   "theft/larceny": 28,
-  "weapons offense": 25,
-  "robbery": 25,
+  "weapons offense": 26,
+  "robbery": 26,
   "DUI/vehicular": 20,
   "child abuse": 12,
   "vehicle theft": 10,
@@ -143,11 +143,11 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 429,
+  "violent": 430,
   "property": 81,
   "drug": 52,
   "other": 47,
-  "weapons": 25
+  "weapons": 26
  },
  "by_month": {
   "2009-05": 1,
@@ -237,6 +237,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 29,
-  "2026-12": 32
+  "2026-12": 34
  }
 }
