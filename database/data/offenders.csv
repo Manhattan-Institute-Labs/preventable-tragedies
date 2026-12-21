@@ -1,4 +1,5 @@
 offender_key,offender_name,state,story_ids,incident_count,first_incident_date,last_incident_date,latest_prior_arrests,latest_prior_convictions,latest_prior_felony_convictions,qualifies_strict
+jenkins_dayjuan_WA,Dayjuan Anthony Jenkins,WA,1038 1034 1035 1036,4,2026,2026-11-28,,5,5,yes
 rodriguez_jesdel_MN,Jesdel Rabin Nicholas-Rodriguez,MN,965 966 969 968,4,2026-12-06,2026-12-07,,11,1,yes
 boston_maurice_MD,Maurice Boston,MD,1022 1024 1023,3,2026-11-12,2026-12-09,6,,,yes
 lee_tommie_FL,Tommie Lee,FL,978 983 982,3,2026-12-08,2026-12-09,,5,,yes
@@ -174,7 +175,7 @@ exantus_ronald_FL,Ronald Exantus,FL,2000164,1,2025-10-09,2025-10-09,,3,,no
 fagone_frank_MA,Frank Joseph Fagone,MA,696,1,2018-05-17,2018-05-17,68,,,yes
 fairfax_al_MI,Al Fairfax,MI,1003102,1,2026-03-24,2026-03-24,,3,3,yes
 farnham_theodore_VT,"Theodore ""Teddy"" Farnham",VT,74,1,2024-07-23,2024-07-23,19,11,11,yes
-faust_andrea_NC,Andrea Faust,NC,2000271,1,2026-02,2026-02,,,,no
+faust_andrea_NC,Andrea Faust,NC,2000271,1,2026-02-12,2026-02-12,,,,no
 fewell_ronnie_NC,Ronnie Fewell,NC,307,1,2025-10-10,2025-10-10,40,,,yes
 field_felicia_NY,Felicia Field,NY,1002748,1,2026-04-16,2026-04-16,14,,,yes
 fields_donald_MI,Donald James Joseph Arthur Fields,MI,1002708,1,2026-04-13,2026-04-13,,3,3,yes
@@ -211,6 +212,7 @@ godfrey_allen_AR,Allen K. Godfrey,AR,1002478,1,2026-02-24,2026-02-24,,,4,yes
 golden_adrian_FL,"Adrian ""Bubba"" Golden",FL,887,1,2014-04-07,2014-04-07,5,3,,yes
 gomer_cherish_UT,Cherish Christine Gomer,UT,2000161,1,2025-08-04,2025-08-04,5,1,1,yes
 good_daniel_FL,Daniel J. Good,FL,943,1,2026-11-28,2026-11-28,7,,,yes
+gore_dijon_NY,Dijon Gore,NY,1044,1,2026-12-14,2026-12-14,,3,3,yes
 goree_claude_CA,Claude Goree,CA,2000243,1,2026-12-04,2026-12-04,,,,no
 gosnell_taylor_SC,Taylor Gosnell,SC,2000091,1,2026-09-29,2026-09-29,,,,no
 graham_henry_IL,Henry Graham,IL,2000113,1,2023-06,2023-06,,,,no
@@ -362,7 +364,8 @@ may_justine_SC,Justine Marie May,SC,2000117,1,2026-09-29,2026-09-29,,,,no
 mcalister_troy_CA,Troy McAlister,CA,2000147,1,2020-12-31,2020-12-31,,,,no
 mccabe_starla_UT,Starla Rae McCabe,UT,940,1,2026-11-29,2026-11-29,,3,3,yes
 mccollister_tony_OH,Tony McCollister,OH,2000097,1,2026-09-28,2026-09-28,,,,no
-mcdaniels_john_NY,John McDaniels,NY,1030,1,2026-12-18,2026-12-18,18,,,yes
+mccombs_nicholas_NC,Nicholas Ryan McCombs,NC,1040,1,2026-12-17,2026-12-17,,5,,yes
+mcdaniels_john_NY,John McDaniels,NY,1030,1,2026-12-18,2026-12-18,18,2,2,yes
 mcdowell_benjamin_SC,Benjamin McDowell,SC,1001552,1,2017-02,2017-02,,7,7,yes
 mcgothigan_patrick_,Patrick Gérard McGothigan,,1002808,1,2026-04-29,2026-04-29,,142,,yes
 mcgrier_terryonto_WV,Terryonto McGrier,WV,601,1,2020-08-28,2020-08-28,,3,3,yes
