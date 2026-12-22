@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-21",
- "stories": 664,
- "stories_strict": 519,
+ "updated": "2026-12-22",
+ "stories": 666,
+ "stories_strict": 521,
  "by_category": {
   "smi": 177,
-  "violent": 170,
+  "violent": 171,
   "unclassified": 162,
-  "petty": 155
+  "petty": 156
  },
- "offenders": 608,
+ "offenders": 610,
  "offenders_multiple_incidents": 16,
  "by_state": {
-  "NY": 145,
-  "FL": 77,
+  "NY": 146,
+  "FL": 78,
   "CA": 44,
   "TX": 28,
   "MI": 27,
@@ -62,8 +62,8 @@
   "DC": 1
  },
  "by_state_strict": {
-  "NY": 127,
-  "FL": 60,
+  "NY": 128,
+  "FL": 61,
   "CA": 32,
   "TX": 24,
   "WA": 23,
@@ -115,8 +115,8 @@
  "by_release_status": {
   "none stated": 373,
   "parole": 76,
-  "bail/bond": 70,
-  "probation": 54,
+  "bail/bond": 71,
+  "probation": 55,
   "early release": 37,
   "supervised release": 31,
   "pretrial release": 21,
@@ -124,13 +124,13 @@
  },
  "by_offense_type": {
   "homicide": 155,
-  "assault": 118,
+  "assault": 119,
   "drug offense": 52,
   "shooting": 46,
   "other": 44,
   "sexual assault": 42,
   "burglary": 30,
-  "theft/larceny": 28,
+  "theft/larceny": 29,
   "weapons offense": 26,
   "robbery": 26,
   "DUI/vehicular": 20,
@@ -143,8 +143,8 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 436,
-  "property": 81,
+  "violent": 437,
+  "property": 82,
   "drug": 52,
   "other": 47,
   "weapons": 26
@@ -237,6 +237,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 32,
-  "2026-12": 36
+  "2026-12": 38
  }
 }
