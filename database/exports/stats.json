@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22",
- "stories": 666,
- "stories_strict": 521,
+ "updated": "2026-12-23",
+ "stories": 670,
+ "stories_strict": 524,
  "by_category": {
-  "smi": 177,
-  "violent": 171,
-  "unclassified": 162,
-  "petty": 156
+  "smi": 178,
+  "violent": 172,
+  "unclassified": 163,
+  "petty": 157
  },
- "offenders": 610,
- "offenders_multiple_incidents": 16,
+ "offenders": 613,
+ "offenders_multiple_incidents": 17,
  "by_state": {
-  "NY": 146,
+  "NY": 148,
   "FL": 78,
   "CA": 44,
   "TX": 28,
@@ -19,7 +19,7 @@
   "IL": 27,
   "WA": 24,
   "MA": 24,
-  "NC": 22,
+  "NC": 23,
   "OH": 20,
   "UT": 16,
   "GA": 15,
@@ -38,10 +38,10 @@
   "VT": 5,
   "ND": 5,
   "ME": 5,
+  "OR": 5,
   "TN": 5,
   "NE": 5,
   "WY": 4,
-  "OR": 4,
   "IN": 4,
   "CO": 4,
   "AL": 3,
@@ -62,7 +62,7 @@
   "DC": 1
  },
  "by_state_strict": {
-  "NY": 128,
+  "NY": 130,
   "FL": 61,
   "CA": 32,
   "TX": 24,
@@ -83,10 +83,10 @@
   "MD": 7,
   "VA": 7,
   "ME": 5,
+  "OR": 5,
   "PA": 5,
   "VT": 4,
   "WY": 4,
-  "OR": 4,
   "TN": 4,
   "CO": 4,
   "NE": 4,
@@ -113,9 +113,9 @@
   "WI": 1
  },
  "by_release_status": {
-  "none stated": 373,
+  "none stated": 376,
   "parole": 76,
-  "bail/bond": 71,
+  "bail/bond": 72,
   "probation": 55,
   "early release": 37,
   "supervised release": 31,
@@ -124,15 +124,15 @@
  },
  "by_offense_type": {
   "homicide": 155,
-  "assault": 119,
+  "assault": 121,
   "drug offense": 52,
   "shooting": 46,
   "other": 44,
   "sexual assault": 42,
-  "burglary": 30,
+  "burglary": 31,
   "theft/larceny": 29,
+  "robbery": 27,
   "weapons offense": 26,
-  "robbery": 26,
   "DUI/vehicular": 20,
   "child abuse": 12,
   "vehicle theft": 10,
@@ -143,8 +143,8 @@
   "carjacking": 2
  },
  "by_severity": {
-  "violent": 437,
-  "property": 82,
+  "violent": 440,
+  "property": 83,
   "drug": 52,
   "other": 47,
   "weapons": 26
@@ -236,7 +236,7 @@
   "2026-08": 32,
   "2026-09": 35,
   "2026-10": 35,
-  "2026-11": 32,
-  "2026-12": 38
+  "2026-11": 33,
+  "2026-12": 40
  }
 }

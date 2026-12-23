@@ -4,6 +4,7 @@ rodriguez_jesdel_MN,Jesdel Rabin Nicholas-Rodriguez,MN,965 966 969 968,4,2026-12
 boston_maurice_MD,Maurice Boston,MD,1022 1024 1023,3,2026-11-12,2026-12-09,6,,,yes
 lee_tommie_FL,Tommie Lee,FL,978 983 982,3,2026-12-08,2026-12-09,,5,,yes
 white_nathan_NY,Nathan White,NY,1002177 961 962,3,2025-11-07,2026-12-06,11,,,yes
+baldwin_davina_NY,Davina Baldwin,NY,1049 1046,2,2026-11-30,2026-12-22,5,,,yes
 brown_tyler_MA,Tyler E. Brown IV,MA,2000036 2000034,2,2025-05-11,2026-05-11,1,2,1,no
 call_rex_ME,Rex Allen Call Jr.,ME,111 917,2,2025-11-13,2026-05-26,,20,,yes
 edwards_antwan_FL,Antwan Cavett Edwards,FL,990 988,2,2026-12-09,2026-12-10,,13,13,yes
@@ -38,7 +39,6 @@ baglini_tyler_MA,Tyler Baglini,MA,1000729,1,2024-09,2024-09,12,,,yes
 bahnasawy_abdulrahman_PA,Abdulrahman El Bahnasawy,PA,2000142,1,2020-12-07,2020-12-07,,,,no
 bailey_omarion_TX,Omarion Bailey,TX,1000267,1,2024-01,2024-01,5,,,yes
 baker_darius_MN,Darius Ahmadd Olson-Baker,MN,1003438,1,2026-07-17,2026-07-17,,4,4,yes
-baldwin_davina_NY,Davina Baldwin,NY,1046,1,2026-12-22,2026-12-22,5,,,yes
 barnett_james_MD,James Barnett,MD,1001932,1,2022-01-24,2022-01-24,,13,,yes
 barr_timothy_ND,Timothy Barr,ND,1001403,1,2016-08-29,2016-08-29,,10,10,yes
 barrett_andrew_WY,"Andrew ""Beau"" Barrett",WY,1001034,1,2025-05-13,2025-05-13,,,3,yes
@@ -103,6 +103,7 @@ camacho_ryan_NC,Ryan Camacho,NC,2000171,1,2026-01-04,2026-01-04,,,,no
 campana_kevin_FL,Kevin Campana,FL,739,1,2024-12-23,2024-12-23,34,,,yes
 campbell_donnie_MD,Donnie David Campbell,MD,1000076,1,2025-01-02,2025-01-02,,3,3,yes
 campoverde_romel_IL,Romel Campoverde,IL,1001160,1,2023,2023,16,,,yes
+caneda_jose_NY,Jose Caneda,NY,1050,1,2026-12-08,2026-12-08,10,,,yes
 cardoso_deibbys_FL,Deibbys Cardoso,FL,1001283,1,2025-09-09,2025-09-09,38,,,yes
 carranza_carlos_CA,Carlos Eduardo Arevalo Carranza,CA,867,1,2019-02-28,2019-02-28,,10,,yes
 caswell_joel_OR,Joel Matthew Caswell,OR,1001235,1,2025-07-26,2025-07-26,,,4,yes
@@ -159,6 +160,7 @@ dotson_stanley_TX,Stanley Dotson,TX,1000709,1,2025-05-03,2025-05-03,26,,2,yes
 douglas_navar_NY,Navar Douglas,NY,302,1,2026-04-28,2026-04-28,7,1,1,yes
 doyle_lashawa_GA,Lashawa Doyle,GA,778,1,2026-08-07,2026-08-07,22,,,yes
 dumont_wilfred_RI,Wilfred Dumont,RI,957,1,2026-11-22,2026-11-22,48,12,12,yes
+dunlap_eulon_OR,Eulon Emery Dunlap,OR,1052,1,2023,2023,,30,30,yes
 durrni_naved_NY,Naved Durrni,NY,1000875,1,2025-06-18,2025-06-18,6,1,,yes
 earl_johnson_NY,Johnson Earl,NY,1000065,1,2024-12-20,2024-12-20,13,,,yes
 eaton_jason_VT,Jason Eaton,VT,2000064,1,2023-11,2023-11,,,,no
@@ -248,6 +250,7 @@ hernandez_bairon_NY,Bairon Hernandez,NY,675,1,2026-03-09,2026-03-09,15,,,yes
 hernandez_gabriel_NY,Gabriel Hernandez,NY,1001996,1,2025-11-18,2025-11-18,6,,,yes
 herrera_yordan_FL,Yordan Soublett Herrera,FL,1003682,1,2026-08-14,2026-08-14,,5,5,yes
 herrin_richard_TX,Richard Herrin,TX,1003444,1,2026,2026,,9,9,yes
+herron_joshua_NC,Joshua Lee Herron,NC,2000273,1,2026-12-19,2026-12-19,,,,no
 hester_scotty_MI,Scotty Hester,MI,349,1,2026-04-09,2026-04-09,,23,23,yes
 heyman_benjamin_VA,Benjamin Scott Heyman,VA,763,1,2025-06-16,2025-06-16,,10,10,yes
 hiles_james_CA,James Robert Hiles,CA,1001579,1,2017-01-16,2017-01-16,,4,4,yes
