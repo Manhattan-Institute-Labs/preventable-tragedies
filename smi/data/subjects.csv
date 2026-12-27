@@ -99,6 +99,7 @@ goree_claude_CA,Claude Goree,CA,INC-000243,1,1,2026-12-04,2026-12-04,,,,mh_histo
 gosnell_taylor_SC,Taylor Gosnell,SC,INC-000091,1,1,2026-09-29,2026-09-29,,,,prior_hospital_discharge police_brought_for_eval prior_arrests crisis_call,,
 graham_henry_IL,Henry Graham,IL,INC-000113,1,1,2023-06,2023-06,,,,prior_arrests homeless mh_history,schizophrenia,
 grier_joseph_GA,Joseph Grier,GA,INC-000149,1,1,2024-06,2024-06,19,,,prior_arrests medication_lapse psych_medication mh_history diagnosis_named,bipolar disorder; schizophrenia,1000386
+haight_jonathan_FL,Jonathan Gilmore Haight,FL,INC-000281,1,1,2026-12-26,2026-12-26,1,,,prior_arrests crisis_call mh_history,,
 hamby_johnathan_GA,Johnathan Hamby,GA,INC-000006,1,1,2026-08-23,2026-08-23,30,,,prior_custody_release prior_arrests competency mh_history,,202
 hansen_lindsay_CA,Lindsay Hansen,CA,INC-000045,1,1,2026-09-11,2026-09-11,,,,prior_hospital_discharge psych_medication mh_history,bipolar disorder,
 harris_iesha_OH,Iesha Harris,OH,INC-000141,1,1,2026-03-02,2026-03-02,,,1,prior_custody_release prior_arrests treatment_refusal,bipolar disorder; mood disorder; personality disorder,
