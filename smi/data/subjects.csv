@@ -99,7 +99,7 @@ goree_claude_CA,Claude Goree,CA,INC-000243,1,1,2026-12-04,2026-12-04,,,,mh_histo
 gosnell_taylor_SC,Taylor Gosnell,SC,INC-000091,1,1,2026-09-29,2026-09-29,,,,prior_hospital_discharge police_brought_for_eval prior_arrests crisis_call,,
 graham_henry_IL,Henry Graham,IL,INC-000113,1,1,2023-06,2023-06,,,,prior_arrests homeless mh_history,schizophrenia,
 grier_joseph_GA,Joseph Grier,GA,INC-000149,1,1,2024-06,2024-06,19,,,prior_arrests medication_lapse psych_medication mh_history diagnosis_named,bipolar disorder; schizophrenia,1000386
-haight_jonathan_FL,Jonathan Gilmore Haight,FL,INC-000281,1,1,2026-12-26,2026-12-26,1,,,prior_arrests crisis_call mh_history,,
+haight_jonathan_FL,Jonathan Gilmore Haight,FL,INC-000281,1,1,2026-12-26,2026-12-26,2,,,prior_custody_release police_brought_for_eval prior_police_contact prior_arrests crisis_call mh_history,,
 hamby_johnathan_GA,Johnathan Hamby,GA,INC-000006,1,1,2026-08-23,2026-08-23,30,,,prior_custody_release prior_arrests competency mh_history,,202
 hansen_lindsay_CA,Lindsay Hansen,CA,INC-000045,1,1,2026-09-11,2026-09-11,,,,prior_hospital_discharge psych_medication mh_history,bipolar disorder,
 harris_iesha_OH,Iesha Harris,OH,INC-000141,1,1,2026-03-02,2026-03-02,,,1,prior_custody_release prior_arrests treatment_refusal,bipolar disorder; mood disorder; personality disorder,
@@ -211,6 +211,7 @@ siders_christina_OH,Christina Siders,OH,INC-000206,1,0,2026-06-30,2026-06-30,,,,
 siders_elizabeth_OH,Elizabeth Siders,OH,INC-000204,1,1,2026-06-30,2026-06-30,,,,police_brought_for_eval competency treatment_refusal mh_history,,
 soto_christopher_FL,Christopher Soto,FL,INC-000017,1,1,2023-06-25,2023-06-25,,,,prior_hospital_discharge psych_medication mh_history diagnosis_named,schizophrenia; delusional disorder,
 soto_victor_NY,Victor Soto,NY,INC-000193,1,1,2026-11-02,2026-11-02,8,,,prior_police_contact prior_arrests edp_call,,
+straw_thomas_MA,Thomas Straw,MA,INC-000283,1,1,2024-12-24,2024-12-24,,,,family_sought_help mh_history,,
 strube_korby_KS,Korby Allen Strube,KS,INC-000055,1,1,2026-07-31,2026-07-31,,,,mh_history,,
 surapanani_siddartha_NJ,Siddartha P. Surapanani,NJ,INC-000190,1,1,2026-07-27,2026-07-27,,,,competency crisis_call psych_medication diagnosis_named,bipolar disorder,
 sweeney_matthew_MA,Matthew Sweeney,MA,INC-000122,1,1,2026-08-22,2026-08-22,1,,,prior_hospital_discharge police_brought_for_eval prior_arrests competency family_sought_help medication_lapse psych_medication treatment_refusal mh_history diagnosis_named,bipolar disorder,
