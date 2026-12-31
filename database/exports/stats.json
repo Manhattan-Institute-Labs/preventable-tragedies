@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "stories": 705,
  "stories_strict": 552,
  "by_category": {
@@ -8,7 +8,7 @@
   "violent": 176,
   "petty": 162
  },
- "offenders": 632,
+ "offenders": 633,
  "offenders_multiple_incidents": 21,
  "by_state": {
   "NY": 162,
