@@ -38,7 +38,7 @@ burke_rhamell_NY,Rhamell Burke,NY,INC-000012,1,1,2026-05,2026-05,4,,,prior_hospi
 burton_robert_FL,Robert Lee Burton Jr.,FL,INC-000197,1,1,2012-01-24,2012-01-24,,,,medication_lapse psych_medication,bipolar disorder,
 butterworth_graham_,Graham Butterworth,,INC-000093,1,0,2026-05-31,2026-05-31,,,,prior_arrests diagnosis_named,bipolar disorder,
 buttrey_jarret_OH,Jarret Buttrey,OH,INC-000050,1,1,2026-08-17,2026-08-17,,,,crisis_call family_sought_help mh_history,,
-butts_liam_NY,Liam Butts,NY,INC-000290,1,1,2026-12-30,2026-12-30,5,,1,police_brought_for_eval prior_arrests edp_call crisis_call mh_history,,1102 1103
+butts_liam_NY,Liam Butts,NY,INC-000290,1,1,2026-12-30,2026-12-30,5,1,1,police_brought_for_eval prior_arrests edp_call crisis_call mh_history,,1102 1103
 cabello_francis_NY,Francis Cabello,NY,INC-000126,1,1,2026-10-15,2026-10-15,,,,prior_hospital_discharge police_brought_for_eval prior_police_contact edp_call crisis_call medication_lapse psych_medication mh_history,,
 cabello_manuel_FL,Manuel Farfan-Cabello,FL,INC-000115,1,1,2026-10-10,2026-10-10,,,,police_brought_for_eval crisis_call mh_history diagnosis_named,schizophrenia,
 camacho_ryan_NC,Ryan Camacho,NC,INC-000171,1,1,2026-01-04,2026-01-04,,,,prior_custody_release prior_police_contact prior_arrests competency crisis_call family_sought_help treatment_refusal homeless mh_history diagnosis_named,schizophrenia,1002173

@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31",
- "stories": 705,
- "stories_strict": 552,
+ "updated": "2027-01-01",
+ "stories": 707,
+ "stories_strict": 554,
  "by_category": {
   "smi": 186,
   "unclassified": 181,
-  "violent": 176,
-  "petty": 162
+  "violent": 177,
+  "petty": 163
  },
- "offenders": 633,
+ "offenders": 635,
  "offenders_multiple_incidents": 21,
  "by_state": {
   "NY": 162,
   "FL": 82,
-  "CA": 45,
+  "CA": 46,
   "MA": 30,
   "MI": 29,
   "TX": 29,
   "IL": 28,
-  "WA": 24,
+  "WA": 25,
   "NC": 23,
   "OH": 21,
   "UT": 16,
@@ -64,9 +64,9 @@
  "by_state_strict": {
   "NY": 143,
   "FL": 64,
-  "CA": 32,
+  "CA": 33,
   "TX": 25,
-  "WA": 23,
+  "WA": 24,
   "MI": 22,
   "IL": 22,
   "NC": 17,
@@ -113,9 +113,9 @@
   "NM": 1
  },
  "by_release_status": {
-  "none stated": 394,
+  "none stated": 395,
   "parole": 79,
-  "bail/bond": 72,
+  "bail/bond": 73,
   "probation": 58,
   "early release": 43,
   "supervised release": 31,
@@ -124,7 +124,7 @@
  },
  "by_offense_type": {
   "homicide": 162,
-  "assault": 124,
+  "assault": 125,
   "drug offense": 53,
   "shooting": 49,
   "other": 46,
@@ -135,7 +135,7 @@
   "weapons offense": 27,
   "DUI/vehicular": 25,
   "vehicle theft": 14,
-  "child abuse": 12,
+  "child abuse": 13,
   "kidnapping": 9,
   "fraud": 9,
   "arson": 9,
@@ -143,7 +143,7 @@
   "carjacking": 3
  },
  "by_severity": {
-  "violent": 459,
+  "violent": 461,
   "property": 92,
   "drug": 53,
   "other": 51,
@@ -226,7 +226,7 @@
   "2025-10": 20,
   "2025-11": 19,
   "2025-12": 13,
-  "2026-01": 15,
+  "2026-01": 16,
   "2026-02": 18,
   "2026-03": 26,
   "2026-04": 26,
@@ -237,6 +237,6 @@
   "2026-09": 35,
   "2026-10": 35,
   "2026-11": 33,
-  "2026-12": 73
+  "2026-12": 74
  }
 }
